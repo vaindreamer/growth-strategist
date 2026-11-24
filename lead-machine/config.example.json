@@ -1,0 +1,32 @@
+{
+  "sender": {
+    "name": "Your Name",
+    "company": "Your Studio Name",
+    "website": "https://yourwebsite.com",
+    "calendar_link": "https://calendly.com/you/15min",
+    "mailing_address": "123 Main St, Suite 100, Austin, TX 78701",
+    "unsubscribe_line": "Not interested? Reply \"no thanks\" and I won't email again."
+  },
+  "google_sheet": {
+    "spreadsheet_id": "PASTE_THE_ID_FROM_THE_SHEET_URL",
+    "worksheet": "Leads"
+  },
+  "min_score_for_email": 40,
+  "campaigns": [
+    {
+      "niche": "fitness",
+      "queries": ["personal trainer", "boutique fitness studio", "yoga studio", "pilates studio"],
+      "cities": ["Austin, TX", "Scottsdale, AZ", "Tampa, FL"]
+    },
+    {
+      "niche": "beauty",
+      "queries": ["med spa", "lash studio", "esthetician", "hair salon"],
+      "cities": ["Austin, TX", "Scottsdale, AZ"]
+    },
+    {
+      "niche": "coaching",
+      "queries": ["business coach", "life coach", "career coach", "marketing consultant"],
+      "cities": ["Denver, CO", "Nashville, TN"]
+    }
+  ]
+}

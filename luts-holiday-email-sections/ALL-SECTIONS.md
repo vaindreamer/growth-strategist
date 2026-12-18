@@ -17,7 +17,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;border-radius:10px 10px 0 0;overflow:hidden;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;border-radius:10px 10px 0 0;overflow:hidden;">
   <tr><td style="background:#0B1E5A;padding:18px 32px;" class="px">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
       <td style="font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:18px;font-weight:900;color:#FFFFFF;letter-spacing:1px;">
@@ -45,7 +45,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td align="center" style="background:#004AAD;padding:36px 32px 28px;" class="px">
     <div style="font-size:13px;letter-spacing:4px;color:#FFB800;font-weight:bold;">&#10022; SEASON'S GREETINGS FROM CEBU &#10022;</div>
     <div class="h1" style="font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:36px;line-height:42px;font-weight:900;color:#FFFFFF;margin-top:12px;">
@@ -73,7 +73,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td style="background:#004AAD;padding:0 32px 32px;" class="px">
     <img src="team-photo.jpg" width="536" alt="The Level Up Talent Solutions team in Cebu" style="display:block;width:100%;max-width:536px;height:auto;border-radius:8px;border:3px solid #FFB800;">
   </td></tr>
@@ -95,7 +95,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td style="padding:36px 40px 8px;" class="px">
     <p style="margin:0 0 16px;font-size:16px;line-height:26px;color:#1F2A44;">Hi {{contact.first_name}},</p>
     <p style="margin:0 0 16px;font-size:16px;line-height:26px;color:#1F2A44;">
@@ -126,7 +126,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td align="center" style="padding:32px 40px 6px;" class="px">
     <div style="font-size:12px;letter-spacing:3px;color:#0099FF;font-weight:bold;">MEET YOUR 2027 SUPPORT TEAM</div>
     <div style="font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:24px;line-height:30px;font-weight:900;color:#0B1E5A;margin-top:8px;">
@@ -152,7 +152,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td style="padding:20px 28px 8px;" class="px">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
       <tr>
@@ -229,7 +229,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td style="padding:18px 34px 8px;" class="px">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0B1E5A;border-radius:8px;">
       <tr>
@@ -266,7 +266,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td style="padding:28px 34px 8px;" class="px">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFF6DC;border:2px dashed #FFB800;border-radius:10px;">
       <tr><td align="center" style="padding:28px 24px;">
@@ -303,7 +303,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td style="padding:30px 40px 10px;" class="px">
     <p style="margin:0 0 16px;font-size:16px;line-height:26px;color:#1F2A44;">
       Wishing you a restful holiday season and a strong start to the new year. When you're ready to plan 2027, we'll be here.
@@ -332,7 +332,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;">
   <tr><td style="padding:20px 40px 32px;" class="px">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:1px solid #E1E7F2;">
       <tr><td style="padding-top:16px;font-size:13px;line-height:20px;color:#6B7590;">
@@ -358,7 +358,7 @@ Paste each block into its own Custom HTML element in GHL, in this order. Set the
     .h1{font-size:30px !important;line-height:36px !important;}
   }
 </style>
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;border-radius:0 0 10px 10px;overflow:hidden;">
+<table role="presentation" class="container" width="100%" align="center" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;margin:0 auto;background:#FFFFFF;font-family:'Poppins',Arial,Helvetica,sans-serif;border-radius:0 0 10px 10px;overflow:hidden;">
   <tr><td align="center" style="background:#0B1E5A;padding:24px 32px;" class="px">
     <div style="font-size:13px;color:#FFFFFF;font-weight:bold;">Level Up Talent Solutions</div>
     <div style="font-size:12px;line-height:19px;color:#9FB6E8;margin-top:6px;">

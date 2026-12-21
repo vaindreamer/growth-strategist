@@ -1,6 +1,6 @@
-.marquee{background:var(--orange);color:var(--ink);overflow:hidden;padding:18px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.marquee{background:var(--qf-orange);color:var(--qf-ink);overflow:hidden;padding:18px 0;border-top:2px solid var(--qf-ink);border-bottom:2px solid var(--qf-ink)}
 .track{display:flex;width:max-content;animation:qfmarq 32s linear infinite}
-.track span{font-family:var(--disp);font-size:34px;line-height:1.1;text-transform:uppercase;white-space:nowrap;padding:0 28px;display:inline-flex;align-items:center;gap:56px}
+.track span{font-family:var(--qf-disp);font-size:34px;line-height:1.1;text-transform:uppercase;white-space:nowrap;padding:0 28px;display:inline-flex;align-items:center;gap:56px}
 .track span::after{content:"✳";font-size:24px}
 @keyframes qfmarq{to{transform:translateX(-50%)}}
 ---HTML---

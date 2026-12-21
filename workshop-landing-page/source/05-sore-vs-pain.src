@@ -3,29 +3,29 @@
 .diff-head h2{font-size:clamp(46px,6.5vw,92px);margin-top:16px}
 .split{display:grid;grid-template-columns:1fr 1fr;position:relative;min-height:560px}
 .side{position:relative;overflow:hidden;padding:72px max(32px,calc((100vw - 1240px)/2 + 32px))}
-.side.sore{background:var(--sand);padding-right:80px}
-.side.pain{background:var(--ink);color:var(--cream);padding-left:80px}
-.ghost{position:absolute;bottom:-.16em;font-family:var(--disp);text-transform:uppercase;font-size:clamp(140px,19vw,300px);line-height:1;pointer-events:none}
+.side.sore{background:var(--qf-sand);padding-right:80px}
+.side.pain{background:var(--qf-ink);color:var(--qf-cream);padding-left:80px}
+.ghost{position:absolute;bottom:-.16em;font-family:var(--qf-disp);text-transform:uppercase;font-size:clamp(140px,19vw,300px);line-height:1;pointer-events:none}
 .sore .ghost{left:max(20px,calc((100vw - 1240px)/2 + 20px));color:rgba(28,28,30,.06)}
 .pain .ghost{right:max(20px,calc((100vw - 1240px)/2 + 20px));color:rgba(232,83,14,.09)}
 .tag{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:8px 14px;border-radius:999px}
-.sore .tag{background:#fff;color:var(--green)}
-.pain .tag{background:var(--orange);color:var(--ink)}
-.side h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(34px,3.4vw,48px);line-height:1;margin:22px 0 28px;max-width:420px}
-.pain h3{color:var(--orange)}
+.sore .tag{background:#fff;color:var(--qf-green)}
+.pain .tag{background:var(--qf-orange);color:var(--qf-ink)}
+.side h3{font-family:var(--qf-disp);font-weight:400;text-transform:uppercase;font-size:clamp(34px,3.4vw,48px);line-height:1;margin:22px 0 28px;max-width:420px}
+.pain h3{color:var(--qf-orange)}
 .side ul{max-width:460px;position:relative}
 .side li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(28,28,30,.12);font-size:17px;line-height:1.5}
-.pain li{border-top-color:rgba(250,247,242,.12);color:var(--soft)}
+.pain li{border-top-color:rgba(250,247,242,.12);color:var(--qf-soft)}
 .side li i{flex:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .sore li i{background:#fff}
 .pain li i{background:rgba(232,83,14,.16)}
-.seam{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:112px;height:112px;border-radius:50%;background:var(--orange);color:var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:40px;z-index:3;border:6px solid var(--cream);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.seam{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:112px;height:112px;border-radius:50%;background:var(--qf-orange);color:var(--qf-ink);display:flex;align-items:center;justify-content:center;font-family:var(--qf-disp);font-size:40px;z-index:3;border:6px solid var(--qf-cream);box-shadow:0 20px 40px rgba(0,0,0,.25)}
 @media (max-width:820px){.split{grid-template-columns:1fr}.side.sore,.side.pain{padding:64px 32px 120px}.seam{width:84px;height:84px;font-size:30px}}
 @media (max-width:600px){.side.sore,.side.pain{padding:56px 20px 110px}}
 ---HTML---
 <section class="diff">
   <div class="wrap diff-head rv">
-    <p class="eyebrow" style="color:var(--rust)">Know the difference</p>
+    <p class="eyebrow" style="color:var(--qf-rust)">Know the difference</p>
     <h2 class="disp">Sore is normal.<br><span class="o">Pain is a signal.</span></h2>
   </div>
   <div class="split">

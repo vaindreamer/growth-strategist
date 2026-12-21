@@ -1,29 +1,61 @@
 <!-- QFitU x Foothills | section: sore-vs-pain
-     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.
-     Needs 00-head-code.html in the page HEAD. -->
+     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this whole file.
+     Self-contained: no header/tracking code needed. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap">
 <style>
+.qf.qf-sore-vs-pain{--qf-ink:#1C1C1E;--qf-ink2:#26262A;--qf-ink3:#3A3A3D;--qf-cream:#FAF7F2;--qf-sand:#EDE8DF;--qf-line:#E4E0D8;--qf-orange:#E8530E;--qf-rust:#B83F08;--qf-peach:#FBE5D9;--qf-green:#1B7D44;--qf-lime:#3CCB73;--qf-muted:#53575A;--qf-soft:#D9D6D0;--qf-disp:Anton,Impact,"Arial Narrow",sans-serif;--qf-body:Poppins,system-ui,sans-serif;font-family:var(--qf-body);color:var(--qf-ink);background:var(--qf-cream);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;width:100%}
+.qf.qf-sore-vs-pain *,.qf.qf-sore-vs-pain *::before,.qf.qf-sore-vs-pain *::after{box-sizing:border-box;font-family:inherit}
+.qf.qf-sore-vs-pain [id]{scroll-margin-top:80px}
+.qf.qf-sore-vs-pain h1,.qf.qf-sore-vs-pain h2,.qf.qf-sore-vs-pain h3,.qf.qf-sore-vs-pain p,.qf.qf-sore-vs-pain ul,.qf.qf-sore-vs-pain li,.qf.qf-sore-vs-pain figure{margin:0;padding:0;font-family:inherit;color:inherit;letter-spacing:normal;text-transform:none;font-weight:inherit;line-height:inherit}
+.qf.qf-sore-vs-pain ul{list-style:none}
+.qf.qf-sore-vs-pain a,.qf.qf-sore-vs-pain a:hover,.qf.qf-sore-vs-pain a:visited{color:inherit;text-decoration:none}
+.qf.qf-sore-vs-pain img,.qf.qf-sore-vs-pain svg{display:block;max-width:100%}
+.qf.qf-sore-vs-pain img{height:auto}
+.qf.qf-sore-vs-pain section{position:relative}
+.qf.qf-sore-vs-pain .wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.qf.qf-sore-vs-pain .disp{font-family:var(--qf-disp);font-weight:400;text-transform:uppercase;letter-spacing:.5px;line-height:.95}
+.qf.qf-sore-vs-pain .eyebrow{font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px;line-height:1.4}
+.qf.qf-sore-vs-pain .eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.qf.qf-sore-vs-pain .o{color:var(--qf-orange)}
+.qf.qf-sore-vs-pain .g{color:var(--qf-lime)}
+.qf.qf-sore-vs-pain .outline{color:transparent;-webkit-text-stroke:2px currentColor}
+.qf.qf-sore-vs-pain .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 28px;border-radius:999px;font:700 17px/1 var(--qf-body);text-decoration:none;border:0;cursor:pointer;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
+.qf.qf-sore-vs-pain .btn .arr{transition:transform .2s ease}
+.qf.qf-sore-vs-pain .btn:hover .arr{transform:translateX(5px)}
+.qf.qf-sore-vs-pain .btn-primary{background:var(--qf-orange);color:#fff}
+.qf.qf-sore-vs-pain .btn-primary:hover{background:#d14a0b;color:#fff}
+.qf.qf-sore-vs-pain .btn-ghost{color:var(--qf-cream);box-shadow:inset 0 0 0 2px rgba(250,247,242,.35)}
+.qf.qf-sore-vs-pain .btn-ghost:hover{box-shadow:inset 0 0 0 2px var(--qf-cream);color:var(--qf-cream)}
+.qf-js .qf.qf-sore-vs-pain .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.qf-js .qf.qf-sore-vs-pain .rv.in{opacity:1;transform:none}
+.qf.qf-sore-vs-pain .rv.d1{transition-delay:.08s}
+.qf.qf-sore-vs-pain .rv.d2{transition-delay:.16s}
+.qf.qf-sore-vs-pain .rv.d3{transition-delay:.24s}
+@media (max-width:600px){.qf.qf-sore-vs-pain .wrap{padding:0 20px}}
+@media (prefers-reduced-motion:reduce){.qf-js .qf.qf-sore-vs-pain .rv{opacity:1;transform:none;transition:none}
+.qf.qf-sore-vs-pain *{animation:none!important}}
 .qf.qf-sore-vs-pain .diff{padding-top:8px}
 .qf.qf-sore-vs-pain .diff-head{padding-bottom:48px;text-align:center}
 .qf.qf-sore-vs-pain .diff-head h2{font-size:clamp(46px,6.5vw,92px);margin-top:16px}
 .qf.qf-sore-vs-pain .split{display:grid;grid-template-columns:1fr 1fr;position:relative;min-height:560px}
 .qf.qf-sore-vs-pain .side{position:relative;overflow:hidden;padding:72px max(32px,calc((100vw - 1240px)/2 + 32px))}
-.qf.qf-sore-vs-pain .side.sore{background:var(--sand);padding-right:80px}
-.qf.qf-sore-vs-pain .side.pain{background:var(--ink);color:var(--cream);padding-left:80px}
-.qf.qf-sore-vs-pain .ghost{position:absolute;bottom:-.16em;font-family:var(--disp);text-transform:uppercase;font-size:clamp(140px,19vw,300px);line-height:1;pointer-events:none}
+.qf.qf-sore-vs-pain .side.sore{background:var(--qf-sand);padding-right:80px}
+.qf.qf-sore-vs-pain .side.pain{background:var(--qf-ink);color:var(--qf-cream);padding-left:80px}
+.qf.qf-sore-vs-pain .ghost{position:absolute;bottom:-.16em;font-family:var(--qf-disp);text-transform:uppercase;font-size:clamp(140px,19vw,300px);line-height:1;pointer-events:none}
 .qf.qf-sore-vs-pain .sore .ghost{left:max(20px,calc((100vw - 1240px)/2 + 20px));color:rgba(28,28,30,.06)}
 .qf.qf-sore-vs-pain .pain .ghost{right:max(20px,calc((100vw - 1240px)/2 + 20px));color:rgba(232,83,14,.09)}
 .qf.qf-sore-vs-pain .tag{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:8px 14px;border-radius:999px}
-.qf.qf-sore-vs-pain .sore .tag{background:#fff;color:var(--green)}
-.qf.qf-sore-vs-pain .pain .tag{background:var(--orange);color:var(--ink)}
-.qf.qf-sore-vs-pain .side h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(34px,3.4vw,48px);line-height:1;margin:22px 0 28px;max-width:420px}
-.qf.qf-sore-vs-pain .pain h3{color:var(--orange)}
+.qf.qf-sore-vs-pain .sore .tag{background:#fff;color:var(--qf-green)}
+.qf.qf-sore-vs-pain .pain .tag{background:var(--qf-orange);color:var(--qf-ink)}
+.qf.qf-sore-vs-pain .side h3{font-family:var(--qf-disp);font-weight:400;text-transform:uppercase;font-size:clamp(34px,3.4vw,48px);line-height:1;margin:22px 0 28px;max-width:420px}
+.qf.qf-sore-vs-pain .pain h3{color:var(--qf-orange)}
 .qf.qf-sore-vs-pain .side ul{max-width:460px;position:relative}
 .qf.qf-sore-vs-pain .side li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(28,28,30,.12);font-size:17px;line-height:1.5}
-.qf.qf-sore-vs-pain .pain li{border-top-color:rgba(250,247,242,.12);color:var(--soft)}
+.qf.qf-sore-vs-pain .pain li{border-top-color:rgba(250,247,242,.12);color:var(--qf-soft)}
 .qf.qf-sore-vs-pain .side li i{flex:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .qf.qf-sore-vs-pain .sore li i{background:#fff}
 .qf.qf-sore-vs-pain .pain li i{background:rgba(232,83,14,.16)}
-.qf.qf-sore-vs-pain .seam{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:112px;height:112px;border-radius:50%;background:var(--orange);color:var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:40px;z-index:3;border:6px solid var(--cream);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.qf.qf-sore-vs-pain .seam{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:112px;height:112px;border-radius:50%;background:var(--qf-orange);color:var(--qf-ink);display:flex;align-items:center;justify-content:center;font-family:var(--qf-disp);font-size:40px;z-index:3;border:6px solid var(--qf-cream);box-shadow:0 20px 40px rgba(0,0,0,.25)}
 @media (max-width:820px){.qf.qf-sore-vs-pain .split{grid-template-columns:1fr}
 .qf.qf-sore-vs-pain .side.sore,.qf.qf-sore-vs-pain .side.pain{padding:64px 32px 120px}
 .qf.qf-sore-vs-pain .seam{width:84px;height:84px;font-size:30px}}
@@ -32,7 +64,7 @@
 <div class="qf qf-sore-vs-pain">
 <section class="diff">
   <div class="wrap diff-head rv">
-    <p class="eyebrow" style="color:var(--rust)">Know the difference</p>
+    <p class="eyebrow" style="color:var(--qf-rust)">Know the difference</p>
     <h2 class="disp">Sore is normal.<br><span class="o">Pain is a signal.</span></h2>
   </div>
   <div class="split">
@@ -67,3 +99,27 @@
   <!-- NOTE: Foothills to review the clinical wording in this section before publishing. -->
 </section>
 </div>
+<script>
+(function(){
+  if(window.__qfInit){window.__qfInit();return;}
+  var d=document.documentElement;
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
+  function scan(){
+    if(io){d.classList.add('qf-js');}
+    var els=document.querySelectorAll('.qf .rv:not([data-qfo])');
+    for(var i=0;i<els.length;i++){els[i].setAttribute('data-qfo','');if(io){io.observe(els[i]);}else{els[i].classList.add('in');}}
+  }
+  window.__qfInit=scan;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('.qf a[href^="#"]');if(!a)return;
+    var id=a.getAttribute('href').slice(1);var t=id&&document.getElementById(id);
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+  scan();
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',scan);}
+  window.addEventListener('load',scan);
+  setTimeout(function(){var els=document.querySelectorAll('.qf .rv:not(.in)');for(var i=0;i<els.length;i++){if(els[i].getBoundingClientRect().top<window.innerHeight){els[i].classList.add('in');}}},2500);
+})();
+</script>

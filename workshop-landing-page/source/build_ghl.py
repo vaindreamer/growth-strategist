@@ -53,48 +53,47 @@ def prefix_css(css, pre):
             out.append('%s{%s}' % (prelude, prefix_css(body, pre)))
         else:
             sels = [s.strip() for s in prelude.split(',')]
-            out.append('%s{%s}' % (','.join(pre + ' ' + s for s in sels), body.strip()))
+            out.append('%s{%s}' % (','.join(s.replace('@self', pre) if '@self' in s else pre + ' ' + s for s in sels), body.strip()))
     return '\n'.join(out)
 
 def minify(css):
     css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
     return re.sub(r'\n\s*\n', '\n', css).strip()
 
-HEAD_TPL = '''<!-- QFitU x Foothills workshop page: shared code.
-     Paste into GHL: Funnel/Website > page > Settings > Tracking Code > HEAD. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-html{scroll-behavior:smooth}
-.qf [id]{scroll-margin-top:80px}
-%s
-</style>
-<script>
+FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap">'
+
+SCRIPT = """<script>
 (function(){
-  var d=document.documentElement; d.classList.add('qf-js');
+  if(window.__qfInit){window.__qfInit();return;}
+  var d=document.documentElement;
   var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
     es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
   },{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
-  var queued=false;
-  function scan(){queued=false;
+  function scan(){
+    if(io){d.classList.add('qf-js');}
     var els=document.querySelectorAll('.qf .rv:not([data-qfo])');
     for(var i=0;i<els.length;i++){els[i].setAttribute('data-qfo','');if(io){io.observe(els[i]);}else{els[i].classList.add('in');}}
   }
-  function q(){if(!queued){queued=true;(window.requestAnimationFrame||setTimeout)(scan);}}
-  document.addEventListener('DOMContentLoaded',function(){scan();if(window.MutationObserver){new MutationObserver(q).observe(document.body,{childList:true,subtree:true});}});
+  window.__qfInit=scan;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('.qf a[href^="#"]');if(!a)return;
+    var id=a.getAttribute('href').slice(1);var t=id&&document.getElementById(id);
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+  scan();
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',scan);}
   window.addEventListener('load',scan);
-  /* safety net: never leave content hidden */
-  setTimeout(function(){var els=document.querySelectorAll('.qf .rv');for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect();if(r.top<window.innerHeight){els[i].classList.add('in');}}},2500);
+  setTimeout(function(){var els=document.querySelectorAll('.qf .rv:not(.in)');for(var i=0;i<els.length;i++){if(els[i].getBoundingClientRect().top<window.innerHeight){els[i].classList.add('in');}}},2500);
 })();
-</script>'''
+</script>"""
 
 def section_id(fname):
     return re.sub(r'^\d+-', '', fname[:-4])
 
-glob_css = minify(open(os.path.join(SRC, '00-global.src')).read())
-head = HEAD_TPL % glob_css
-open(os.path.join(GHL, '00-head-code.html'), 'w').write(head + '\n')
+base_css = minify(open(os.path.join(SRC, '00-base.src')).read())
+old = os.path.join(GHL, '00-head-code.html')
+if os.path.exists(old):
+    os.remove(old)
 
 sections = []
 for path in sorted(glob.glob(os.path.join(SRC, '[0-9][0-9]-*.src'))):
@@ -104,14 +103,14 @@ for path in sorted(glob.glob(os.path.join(SRC, '[0-9][0-9]-*.src'))):
     sid = section_id(fname)
     css, html = open(path).read().split('---HTML---')
     pre = '.qf.qf-%s' % sid
-    css = prefix_css(minify(css), pre)
+    css = prefix_css(base_css, pre) + '\n' + prefix_css(minify(css), pre)
     html = (html.strip().replace('__SCALE__', scale_spans()).replace('__CHECKO__', CHECKO)
             .replace('__CHECK__', CHECK).replace('__ALERT__', ALERT))
     assert '__' not in html.replace('__', '', 0) or True
     snippet = ('<!-- QFitU x Foothills | section: %s\n'
-               '     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.\n'
-               '     Needs 00-head-code.html in the page HEAD. -->\n'
-               '<style>\n%s\n</style>\n<div class="qf qf-%s">\n%s\n</div>\n') % (sid, css, sid, html)
+               '     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this whole file.\n'
+               '     Self-contained: no header/tracking code needed. -->\n'
+               '%s\n<style>\n%s\n</style>\n<div class="qf qf-%s">\n%s\n</div>\n%s\n') % (sid, FONTS, css, sid, html, SCRIPT)
     leftover = re.findall(r'__[A-Z]+__', snippet)
     assert not leftover, (fname, leftover)
     open(os.path.join(GHL, fname[:-4] + '.html'), 'w').write(snippet)
@@ -121,7 +120,7 @@ body = '\n'.join(sections)
 open(os.path.join(GHL, 'ALL-IN-ONE.html'), 'w').write(
     '<!-- QFitU x Foothills workshop page: everything in one block.\n'
     '     Use this ONLY if you prefer a single Custom HTML element instead of one per section. -->\n'
-    + head + '\n' + body)
+    + body)
 
 preview = body
 for tok, f in IMAGES.items():
@@ -132,5 +131,5 @@ open(os.path.join(OUT, 'index.html'), 'w').write(
     '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
     '<title>Pain vs. Soreness Workshop — QFitU x Foothills Sports Medicine</title>\n'
     '<style>body{margin:0;background:#FAF7F2}</style>\n'
-    + head + '\n</head>\n<body>\n' + preview + '\n</body>\n</html>\n')
+    + '\n</head>\n<body>\n' + preview + '\n</body>\n</html>\n')
 print('built', len(sections), 'sections')

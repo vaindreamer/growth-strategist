@@ -1,29 +1,29 @@
-.register{background:var(--ink);color:var(--cream);padding:120px 0;overflow:hidden}
+.register{background:var(--qf-ink);color:var(--qf-cream);padding:120px 0;overflow:hidden}
 .register::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 500px at 10% 0%,rgba(232,83,14,.18),transparent 60%);pointer-events:none}
 .register .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;position:relative}
 .register h2{font-size:clamp(64px,8vw,128px);margin-top:16px}
-.register .lead{margin-top:22px;font-size:17px;line-height:1.7;color:var(--soft);max-width:460px}
+.register .lead{margin-top:22px;font-size:17px;line-height:1.7;color:var(--qf-soft);max-width:460px}
 .seats{margin-top:36px}
 .seat-grid{display:grid;grid-template-columns:repeat(6,40px);gap:10px}
-.seat-grid span{width:40px;height:40px;border-radius:10px 10px 6px 6px;border:2px solid var(--orange);position:relative}
+.seat-grid span{width:40px;height:40px;border-radius:10px 10px 6px 6px;border:2px solid var(--qf-orange);position:relative}
 .seat-grid span::after{content:"";position:absolute;left:4px;right:4px;bottom:4px;height:6px;border-radius:3px;background:rgba(232,83,14,.45)}
-.seats p{margin-top:14px;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--orange)}
-.where{margin-top:36px;background:var(--ink2);border:1.5px solid var(--ink3);border-radius:22px;overflow:hidden;max-width:520px}
+.seats p{margin-top:14px;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--qf-orange)}
+.where{margin-top:36px;background:var(--qf-ink2);border:1.5px solid var(--qf-ink3);border-radius:22px;overflow:hidden;max-width:520px}
 .where img{width:100%;height:170px;object-fit:cover;object-position:50% 30%}
 .where .rowsx{padding:20px 22px;display:flex;flex-direction:column;gap:10px}
 .where .r{display:flex;gap:12px;align-items:center;font-size:15px;font-weight:500}
 .where svg{flex:none}
-.formcard{background:var(--cream);color:var(--ink);border-radius:28px;padding:36px;position:relative}
-.formcard::before,.formcard::after{content:"";position:absolute;top:96px;width:32px;height:32px;border-radius:50%;background:var(--ink)}
+.formcard{background:var(--qf-cream);color:var(--qf-ink);border-radius:28px;padding:36px;position:relative}
+.formcard::before,.formcard::after{content:"";position:absolute;top:96px;width:32px;height:32px;border-radius:50%;background:var(--qf-ink)}
 .formcard::before{left:-16px} .formcard::after{right:-16px}
-.fhead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:26px;margin-bottom:24px;border-bottom:2px dashed var(--line);min-height:70px}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:26px;margin-bottom:24px;border-bottom:2px dashed var(--qf-line);min-height:70px}
 .fhead .disp{font-size:32px}
-.fhead small{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--rust);text-align:right;line-height:1.5}
+.fhead small{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--qf-rust);text-align:right;line-height:1.5}
 .ghl-form{min-height:420px}
 .ghl-form iframe{width:100%!important;border:0!important;display:block}
-.ghl-placeholder{min-height:420px;border:2px dashed #CFCAC1;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:24px;color:var(--muted);font-size:14px}
-.ghl-placeholder b{font-size:16px;color:var(--ink)}
-.fnote{margin-top:16px;font-size:12px;color:var(--muted);text-align:center}
+.ghl-placeholder{min-height:420px;border:2px dashed #CFCAC1;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:24px;color:var(--qf-muted);font-size:14px}
+.ghl-placeholder b{font-size:16px;color:var(--qf-ink)}
+.fnote{margin-top:16px;font-size:12px;color:var(--qf-muted);text-align:center}
 @media (max-width:1024px){.register .wrap{grid-template-columns:1fr}}
 @media (max-width:600px){.register{padding:80px 0}.formcard{padding:26px 18px}.seat-grid{grid-template-columns:repeat(6,32px);gap:8px}.seat-grid span{width:32px;height:32px}}
 ---HTML---

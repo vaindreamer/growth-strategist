@@ -1,23 +1,55 @@
 <!-- QFitU x Foothills | section: partners
-     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.
-     Needs 00-head-code.html in the page HEAD. -->
+     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this whole file.
+     Self-contained: no header/tracking code needed. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap">
 <style>
+.qf.qf-partners{--qf-ink:#1C1C1E;--qf-ink2:#26262A;--qf-ink3:#3A3A3D;--qf-cream:#FAF7F2;--qf-sand:#EDE8DF;--qf-line:#E4E0D8;--qf-orange:#E8530E;--qf-rust:#B83F08;--qf-peach:#FBE5D9;--qf-green:#1B7D44;--qf-lime:#3CCB73;--qf-muted:#53575A;--qf-soft:#D9D6D0;--qf-disp:Anton,Impact,"Arial Narrow",sans-serif;--qf-body:Poppins,system-ui,sans-serif;font-family:var(--qf-body);color:var(--qf-ink);background:var(--qf-cream);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;width:100%}
+.qf.qf-partners *,.qf.qf-partners *::before,.qf.qf-partners *::after{box-sizing:border-box;font-family:inherit}
+.qf.qf-partners [id]{scroll-margin-top:80px}
+.qf.qf-partners h1,.qf.qf-partners h2,.qf.qf-partners h3,.qf.qf-partners p,.qf.qf-partners ul,.qf.qf-partners li,.qf.qf-partners figure{margin:0;padding:0;font-family:inherit;color:inherit;letter-spacing:normal;text-transform:none;font-weight:inherit;line-height:inherit}
+.qf.qf-partners ul{list-style:none}
+.qf.qf-partners a,.qf.qf-partners a:hover,.qf.qf-partners a:visited{color:inherit;text-decoration:none}
+.qf.qf-partners img,.qf.qf-partners svg{display:block;max-width:100%}
+.qf.qf-partners img{height:auto}
+.qf.qf-partners section{position:relative}
+.qf.qf-partners .wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.qf.qf-partners .disp{font-family:var(--qf-disp);font-weight:400;text-transform:uppercase;letter-spacing:.5px;line-height:.95}
+.qf.qf-partners .eyebrow{font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px;line-height:1.4}
+.qf.qf-partners .eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.qf.qf-partners .o{color:var(--qf-orange)}
+.qf.qf-partners .g{color:var(--qf-lime)}
+.qf.qf-partners .outline{color:transparent;-webkit-text-stroke:2px currentColor}
+.qf.qf-partners .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 28px;border-radius:999px;font:700 17px/1 var(--qf-body);text-decoration:none;border:0;cursor:pointer;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
+.qf.qf-partners .btn .arr{transition:transform .2s ease}
+.qf.qf-partners .btn:hover .arr{transform:translateX(5px)}
+.qf.qf-partners .btn-primary{background:var(--qf-orange);color:#fff}
+.qf.qf-partners .btn-primary:hover{background:#d14a0b;color:#fff}
+.qf.qf-partners .btn-ghost{color:var(--qf-cream);box-shadow:inset 0 0 0 2px rgba(250,247,242,.35)}
+.qf.qf-partners .btn-ghost:hover{box-shadow:inset 0 0 0 2px var(--qf-cream);color:var(--qf-cream)}
+.qf-js .qf.qf-partners .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.qf-js .qf.qf-partners .rv.in{opacity:1;transform:none}
+.qf.qf-partners .rv.d1{transition-delay:.08s}
+.qf.qf-partners .rv.d2{transition-delay:.16s}
+.qf.qf-partners .rv.d3{transition-delay:.24s}
+@media (max-width:600px){.qf.qf-partners .wrap{padding:0 20px}}
+@media (prefers-reduced-motion:reduce){.qf-js .qf.qf-partners .rv{opacity:1;transform:none;transition:none}
+.qf.qf-partners *{animation:none!important}}
 .qf.qf-partners .partner{padding:96px 0}
 .qf.qf-partners .partner .wrap{display:grid;grid-template-columns:auto 1fr;gap:72px;align-items:center}
 .qf.qf-partners .logos{display:flex;align-items:center;position:relative}
 .qf.qf-partners .logo{width:200px;height:200px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px -18px rgba(28,28,30,.35)}
 .qf.qf-partners .logo.f{background:#000}
 .qf.qf-partners .logo.f img{width:100%;height:100%;object-fit:contain;padding:8px}
-.qf.qf-partners .logo.q{background:#fff;margin-left:-26px;border:1.5px solid var(--line);padding:30px}
+.qf.qf-partners .logo.q{background:#fff;margin-left:-26px;border:1.5px solid var(--qf-line);padding:30px}
 .qf.qf-partners .logo.q img{width:100%;height:auto;object-fit:contain}
-.qf.qf-partners .plus{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:30px;z-index:2;border:4px solid var(--cream)}
+.qf.qf-partners .plus{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:var(--qf-orange);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--qf-disp);font-size:30px;z-index:2;border:4px solid var(--qf-cream)}
 .qf.qf-partners .partner h2{font-size:clamp(44px,5vw,68px)}
-.qf.qf-partners .partner .lead{margin-top:18px;font-size:17px;line-height:1.7;color:var(--muted);max-width:620px}
+.qf.qf-partners .partner .lead{margin-top:18px;font-size:17px;line-height:1.7;color:var(--qf-muted);max-width:620px}
 .qf.qf-partners .roles{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.qf.qf-partners .roles span{font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff}
+.qf.qf-partners .roles span{font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--qf-line);background:#fff}
 .qf.qf-partners .roles b{font-weight:700}
-.qf.qf-partners .roles .rf b{color:var(--green)}
-.qf.qf-partners .roles .rq b{color:var(--rust)}
+.qf.qf-partners .roles .rf b{color:var(--qf-green)}
+.qf.qf-partners .roles .rq b{color:var(--qf-rust)}
 @media (max-width:1024px){.qf.qf-partners .partner .wrap{grid-template-columns:1fr;gap:40px}}
 @media (max-width:600px){.qf.qf-partners .logo{width:150px;height:150px}
 .qf.qf-partners .logo.q{padding:22px;margin-left:-14px}}
@@ -31,7 +63,7 @@
       <div class="logo q"><img src="IMAGE_URL_QFITU_LOGO" alt="Quinntessential Fitness logo" width="800" height="469" loading="lazy"></div>
     </div>
     <div class="rv d1">
-      <p class="eyebrow" style="color:var(--rust)">Stronger together</p>
+      <p class="eyebrow" style="color:var(--qf-rust)">Stronger together</p>
       <h2 class="disp" style="margin-top:14px">Two teams. <span class="o">One goal.</span></h2>
       <p class="lead">Foothills Sports Medicine Physical Therapy and Quinntessential Fitness teamed up to serve our patients and clients better. Foothills brings the clinical expertise to tell you what's going on. QFitU brings the coaching to help you train intelligently once you know.</p>
       <div class="roles"><span class="rf"><b>Foothills</b> · what's going on</span><span class="rq"><b>QFitU</b> · how to train once you know</span></div>
@@ -39,3 +71,27 @@
   </div>
 </section>
 </div>
+<script>
+(function(){
+  if(window.__qfInit){window.__qfInit();return;}
+  var d=document.documentElement;
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
+  function scan(){
+    if(io){d.classList.add('qf-js');}
+    var els=document.querySelectorAll('.qf .rv:not([data-qfo])');
+    for(var i=0;i<els.length;i++){els[i].setAttribute('data-qfo','');if(io){io.observe(els[i]);}else{els[i].classList.add('in');}}
+  }
+  window.__qfInit=scan;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('.qf a[href^="#"]');if(!a)return;
+    var id=a.getAttribute('href').slice(1);var t=id&&document.getElementById(id);
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+  scan();
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',scan);}
+  window.addEventListener('load',scan);
+  setTimeout(function(){var els=document.querySelectorAll('.qf .rv:not(.in)');for(var i=0;i<els.length;i++){if(els[i].getBoundingClientRect().top<window.innerHeight){els[i].classList.add('in');}}},2500);
+})();
+</script>

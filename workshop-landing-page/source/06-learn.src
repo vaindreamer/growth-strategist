@@ -1,19 +1,19 @@
-.learn{background:var(--orange);padding:110px 0;margin-top:96px}
+.learn{background:var(--qf-orange);padding:110px 0;margin-top:96px}
 .learn .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
 .side-head{position:sticky;top:110px}
-.side-head h2{font-size:clamp(52px,6vw,92px);margin-top:16px;color:var(--ink)}
+.side-head h2{font-size:clamp(52px,6vw,92px);margin-top:16px;color:var(--qf-ink)}
 .side-head h2 .w{color:#fff}
 .side-head p.sub{margin-top:22px;font-size:18px;font-weight:500;line-height:1.6;max-width:380px}
-.side-head .btn{margin-top:28px;background:var(--ink);color:var(--cream)}
+.side-head .btn{margin-top:28px;background:var(--qf-ink);color:var(--qf-cream)}
 .side-head .btn:hover{background:#000;color:#fff}
-.rows{border-top:2px solid var(--ink)}
-.lrow{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;padding:28px 24px 28px 0;border-bottom:2px solid var(--ink);transition:background .25s ease,color .25s ease,padding .25s ease}
-.lrow .n{font-family:var(--disp);font-size:76px;line-height:.9;color:transparent;-webkit-text-stroke:2px var(--ink);transition:color .25s}
+.rows{border-top:2px solid var(--qf-ink)}
+.lrow{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;padding:28px 24px 28px 0;border-bottom:2px solid var(--qf-ink);transition:background .25s ease,color .25s ease,padding .25s ease}
+.lrow .n{font-family:var(--qf-disp);font-size:76px;line-height:.9;color:transparent;-webkit-text-stroke:2px var(--qf-ink);transition:color .25s}
 .lrow h3{font-size:22px;font-weight:700;line-height:1.25}
 .lrow p{margin-top:6px;font-size:15px;line-height:1.6;color:rgba(28,28,30,.78)}
-.lrow:hover,.lrow.hl{background:var(--ink);color:var(--cream);padding-left:24px;border-radius:18px}
-.lrow:hover .n,.lrow.hl .n{color:var(--orange);-webkit-text-stroke-color:var(--orange)}
-.lrow:hover p,.lrow.hl p{color:var(--soft)}
+.lrow:hover,.lrow.hl{background:var(--qf-ink);color:var(--qf-cream);padding-left:24px;border-radius:18px}
+.lrow:hover .n,.lrow.hl .n{color:var(--qf-orange);-webkit-text-stroke-color:var(--qf-orange)}
+.lrow:hover p,.lrow.hl p{color:var(--qf-soft)}
 @media (max-width:1024px){.learn .wrap{grid-template-columns:1fr;gap:40px}.side-head{position:static}}
 @media (max-width:600px){.learn{padding:80px 0}.lrow{grid-template-columns:72px 1fr;gap:16px}.lrow .n{font-size:52px}}
 ---HTML---

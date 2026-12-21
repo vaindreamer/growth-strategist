@@ -1,7 +1,7 @@
-.foot{background:var(--orange);color:var(--ink);padding:56px 0 36px;overflow:hidden}
-.mark{font-family:var(--disp);font-size:clamp(48px,11vw,160px);line-height:.9;letter-spacing:-1px;white-space:nowrap}
-.mark .x{font-family:var(--body);font-weight:300;color:var(--cream)}
-.frow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;margin-top:32px;padding-top:24px;border-top:2px solid var(--ink);font-size:14px;font-weight:600}
+.foot{background:var(--qf-orange);color:var(--qf-ink);padding:56px 0 36px;overflow:hidden}
+.mark{font-family:var(--qf-disp);font-size:clamp(48px,11vw,160px);line-height:.9;letter-spacing:-1px;white-space:nowrap}
+.mark .x{font-family:var(--qf-body);font-weight:300;color:var(--qf-cream)}
+.frow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;margin-top:32px;padding-top:24px;border-top:2px solid var(--qf-ink);font-size:14px;font-weight:600}
 .disclaimer{margin-top:18px;font-size:13px;line-height:1.6;max-width:720px}
 ---HTML---
 <footer class="foot">

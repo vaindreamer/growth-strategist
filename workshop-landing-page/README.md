@@ -4,9 +4,11 @@
 
 ## Files
 
+Every section file is **self-contained**: it brings its own fonts, styles and script. You don't need any header or tracking code. Paste each file whole, from the first line to the last.
+
+
 | File | What it is | Where it goes in GHL |
 |---|---|---|
-| `ghl/00-head-code.html` | Fonts, shared styles, scroll animations | Page **Settings → Tracking Code → Header** (once per page) |
 | `ghl/01-nav.html` | Top bar (stays fixed at the top while scrolling) | Section 1 |
 | `ghl/02-hero.html` | Headline, hero photo, pain scale, event ticket | Section 2 |
 | `ghl/03-marquee.html` | Scrolling orange banner | Section 3 |
@@ -20,7 +22,7 @@
 | `ghl/11-agenda.html` | Agenda + "This is for you if…" | Section 11 |
 | `ghl/12-register.html` | Save your seat + **GHL form slot** | Section 12 |
 | `ghl/13-footer.html` | Footer + disclaimer | Section 13 |
-| `ghl/ALL-IN-ONE.html` | Head code + every section in one block | Use instead of the above if you'd rather paste once |
+| `ghl/ALL-IN-ONE.html` | Every section in one block | Use instead of the above if you'd rather paste once |
 
 ## Steps
 
@@ -36,13 +38,18 @@
    | `IMAGE_URL_MIMI` | `coach-mimi.jpg` | 10-hosts |
    | `IMAGE_URL_STOREFRONT` | `foothills-storefront.jpg` | 12-register |
 
-3. **Head code:** paste `00-head-code.html` into the page's **Header tracking code**.
-4. **Sections:** for each section file, add a new GHL section and set it to **full width** with **0 padding** on all sides (and no background color). Add a **Custom JS/HTML** element to it and paste the file in.
-5. **Form:** open `12-register.html`, find `PASTE YOUR GHL FORM EMBED CODE HERE`, and paste your form's embed code there (**Sites → Forms → your form → Integrate → Embed**). Then delete the `<div class="ghl-placeholder">…</div>` line under it.
+3. **Sections:** for each section file, add a new GHL section and set it to **full width** with **0 padding** on all sides (and no background color). Add a **Custom JS/HTML** element to it and paste the file in.
+4. **Form:** open `12-register.html`, find `PASTE YOUR GHL FORM EMBED CODE HERE`, and paste your form's embed code there (**Sites → Forms → your form → Integrate → Embed**). Then delete the `<div class="ghl-placeholder">…</div>` line under it.
 
 Every "Reserve My Seat" / "Save My Seat" button links to `#register`, which is the section that holds the form, so the buttons scroll straight to it.
 
 **Using GHL's own Form element instead of the embed code?** Delete the whole `<div class="ghl-form">…</div>` block in `12-register.html`. Put a GHL **Form** element in its own section right below it, and set that section's **Element ID** to `register-form`. Then change the `#register` links to `#register-form` in every file.
+
+## Troubleshooting
+
+- **Photo shows as text instead of an image:** that section still has an `IMAGE_URL_...` placeholder (or the link is wrong). Replace it with the GHL Media Library URL.
+- **Plain black text, blue links, Times font:** only part of a section file was pasted. Paste the whole file, including the `<link>`, `<style>` and `<script>` parts.
+- **The GHL builder canvas can look different from the live page.** Check it with GHL's **Preview** button or on the published page.
 
 ## Before publishing
 

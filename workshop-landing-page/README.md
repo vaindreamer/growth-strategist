@@ -49,6 +49,7 @@ Every "Reserve My Seat" / "Save My Seat" button links to `#register`, which is t
 
 - **Photo shows as text instead of an image:** that section still has an `IMAGE_URL_...` placeholder (or the link is wrong). Replace it with the GHL Media Library URL.
 - **Plain black text, blue links, Times font:** only part of a section file was pasted. Paste the whole file, including the `<link>`, `<style>` and `<script>` parts.
+- **Gaps or light strips between sections:** set each GHL section, row and column to **0 padding / 0 margin**. The sections stretch to the full screen width on their own, even inside GHL's fixed-width rows.
 - **The GHL builder canvas can look different from the live page.** Check it with GHL's **Preview** button or on the published page.
 
 ## Before publishing

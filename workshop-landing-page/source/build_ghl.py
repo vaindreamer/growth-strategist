@@ -110,7 +110,7 @@ for path in sorted(glob.glob(os.path.join(SRC, '[0-9][0-9]-*.src'))):
     snippet = ('<!-- QFitU x Foothills | section: %s\n'
                '     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this whole file.\n'
                '     Self-contained: no header/tracking code needed. -->\n'
-               '%s\n<style>\n%s\n</style>\n<div class="qf qf-%s">\n%s\n</div>\n%s\n') % (sid, FONTS, css, sid, html, SCRIPT)
+               '%s\n<style>\nhtml{overflow-x:clip}\n%s\n</style>\n<div class="qf qf-%s">\n%s\n</div>\n%s\n') % (sid, FONTS, css, sid, html, SCRIPT)
     leftover = re.findall(r'__[A-Z]+__', snippet)
     assert not leftover, (fname, leftover)
     open(os.path.join(GHL, fname[:-4] + '.html'), 'w').write(snippet)

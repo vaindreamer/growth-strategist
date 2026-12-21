@@ -1,0 +1,71 @@
+<!-- QFitU x Foothills | section: hosts
+     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.
+     Needs 00-head-code.html in the page HEAD. -->
+<style>
+.qf.qf-hosts .hosts{padding:120px 0 110px;overflow:hidden}
+.qf.qf-hosts .hosts-head{text-align:center}
+.qf.qf-hosts .hosts h2{font-size:clamp(50px,6.5vw,96px);margin-top:16px}
+.qf.qf-hosts .cards{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;margin:64px auto 0;max-width:1080px}
+.qf.qf-hosts .card{background:#fff;border-radius:28px;padding:18px 18px 30px;border:1.5px solid var(--line);box-shadow:0 30px 60px -20px rgba(28,28,30,.18);transition:transform .35s ease;height:100%;display:flex;flex-direction:column}
+.qf.qf-hosts .tilt-a .card{transform:rotate(-2deg)}
+.qf.qf-hosts .tilt-b .card{transform:rotate(2deg)}
+.qf.qf-hosts .card:hover{transform:rotate(0) translateY(-6px)!important}
+.qf.qf-hosts .pic{position:relative;height:380px;border-radius:18px;overflow:hidden}
+.qf.qf-hosts .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.qf.qf-hosts .tilt-a .pic{background:#dfe9e3}
+.qf.qf-hosts .tilt-b .pic{background:var(--peach)}
+.qf.qf-hosts .band{position:absolute;left:16px;top:16px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:7px 12px;border-radius:999px;color:#fff}
+.qf.qf-hosts .tilt-a .band{background:var(--green)}
+.qf.qf-hosts .tilt-b .band{background:var(--orange)}
+.qf.qf-hosts .cbody{padding:24px 10px 0;flex:1;display:flex;flex-direction:column}
+.qf.qf-hosts .card h3{font-size:24px;font-weight:700;line-height:1.25}
+.qf.qf-hosts .role{margin:6px 0 14px;font-size:14px;font-weight:600}
+.qf.qf-hosts .tilt-a .role{color:var(--green)}
+.qf.qf-hosts .tilt-b .role{color:var(--rust)}
+.qf.qf-hosts .bio{font-size:15px;line-height:1.65;color:var(--muted)}
+.qf.qf-hosts .bio + .bio{margin-top:10px}
+.qf.qf-hosts .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:18px}
+.qf.qf-hosts .facts span{font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--cream);border:1px solid var(--line)}
+.qf.qf-hosts .cross{align-self:center;font-family:var(--body);font-weight:300;font-size:120px;line-height:1;color:var(--orange);padding:0 18px}
+@media (max-width:900px){.qf.qf-hosts .cards{grid-template-columns:1fr;gap:8px;max-width:540px}
+.qf.qf-hosts .cross{text-align:center;font-size:80px}
+.qf.qf-hosts .tilt-a .card,.qf.qf-hosts .tilt-b .card{transform:none}}
+@media (max-width:600px){.qf.qf-hosts .hosts{padding:80px 0}
+.qf.qf-hosts .pic{height:340px}}
+</style>
+<div class="qf qf-hosts">
+<section id="hosts" class="hosts">
+  <div class="wrap">
+    <div class="hosts-head rv">
+      <p class="eyebrow" style="color:var(--rust)">Your hosts</p>
+      <h2 class="disp">Meet the <span class="o">experts</span></h2>
+    </div>
+    <div class="cards">
+      <div class="tilt-a rv">
+        <article class="card">
+          <div class="pic"><img src="IMAGE_URL_DANI" alt="Danielle Goettl-Vergne, PT, DPT, clinic director at Foothills Sports Medicine" width="436" height="664" loading="lazy"><span class="band">Foothills Sports Medicine</span></div>
+          <div class="cbody">
+            <h3>Danielle "Dani" Goettl-Vergne, PT, DPT</h3>
+            <p class="role">Clinic Director · with Foothills since 2018</p>
+            <p class="bio">A Phoenix native with a background in competitive gymnastics, Dani knows the triumphs and trials of athletic pursuit firsthand. Her treatment centers on active patient involvement, collaborative goal-setting, and real education, backed by hands-on manual therapy.</p>
+            <p class="bio">Off the clock, you'll find her leading group spin classes or hiking with her husband and cattle dog.</p>
+            <div class="facts"><span>Dry needling (TDN)</span><span>Cupping</span><span>Mobilization with movement</span></div>
+          </div>
+        </article>
+      </div>
+      <span class="cross rv d1" aria-hidden="true">×</span>
+      <div class="tilt-b rv d2">
+        <article class="card">
+          <div class="pic"><img src="IMAGE_URL_MIMI" alt="Coach Mimi Quinn, owner of Quinntessential Fitness" width="800" height="1141" loading="lazy"><span class="band">Quinntessential Fitness</span></div>
+          <div class="cbody">
+            <h3>Coach Mimi Quinn</h3>
+            <p class="role">Owner · MS Exercise Science · LMT</p>
+            <p class="bio">Former competitive kickboxer who helps adults 40+ build strength, stability, and mobility that lasts.</p>
+            <div class="facts"><span>Strength</span><span>Stability</span><span>Mobility</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+</div>

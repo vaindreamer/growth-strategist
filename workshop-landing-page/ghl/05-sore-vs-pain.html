@@ -1,0 +1,69 @@
+<!-- QFitU x Foothills | section: sore-vs-pain
+     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.
+     Needs 00-head-code.html in the page HEAD. -->
+<style>
+.qf.qf-sore-vs-pain .diff{padding-top:8px}
+.qf.qf-sore-vs-pain .diff-head{padding-bottom:48px;text-align:center}
+.qf.qf-sore-vs-pain .diff-head h2{font-size:clamp(46px,6.5vw,92px);margin-top:16px}
+.qf.qf-sore-vs-pain .split{display:grid;grid-template-columns:1fr 1fr;position:relative;min-height:560px}
+.qf.qf-sore-vs-pain .side{position:relative;overflow:hidden;padding:72px max(32px,calc((100vw - 1240px)/2 + 32px))}
+.qf.qf-sore-vs-pain .side.sore{background:var(--sand);padding-right:80px}
+.qf.qf-sore-vs-pain .side.pain{background:var(--ink);color:var(--cream);padding-left:80px}
+.qf.qf-sore-vs-pain .ghost{position:absolute;bottom:-.16em;font-family:var(--disp);text-transform:uppercase;font-size:clamp(140px,19vw,300px);line-height:1;pointer-events:none}
+.qf.qf-sore-vs-pain .sore .ghost{left:max(20px,calc((100vw - 1240px)/2 + 20px));color:rgba(28,28,30,.06)}
+.qf.qf-sore-vs-pain .pain .ghost{right:max(20px,calc((100vw - 1240px)/2 + 20px));color:rgba(232,83,14,.09)}
+.qf.qf-sore-vs-pain .tag{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+.qf.qf-sore-vs-pain .sore .tag{background:#fff;color:var(--green)}
+.qf.qf-sore-vs-pain .pain .tag{background:var(--orange);color:var(--ink)}
+.qf.qf-sore-vs-pain .side h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(34px,3.4vw,48px);line-height:1;margin:22px 0 28px;max-width:420px}
+.qf.qf-sore-vs-pain .pain h3{color:var(--orange)}
+.qf.qf-sore-vs-pain .side ul{max-width:460px;position:relative}
+.qf.qf-sore-vs-pain .side li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(28,28,30,.12);font-size:17px;line-height:1.5}
+.qf.qf-sore-vs-pain .pain li{border-top-color:rgba(250,247,242,.12);color:var(--soft)}
+.qf.qf-sore-vs-pain .side li i{flex:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.qf.qf-sore-vs-pain .sore li i{background:#fff}
+.qf.qf-sore-vs-pain .pain li i{background:rgba(232,83,14,.16)}
+.qf.qf-sore-vs-pain .seam{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:112px;height:112px;border-radius:50%;background:var(--orange);color:var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:40px;z-index:3;border:6px solid var(--cream);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+@media (max-width:820px){.qf.qf-sore-vs-pain .split{grid-template-columns:1fr}
+.qf.qf-sore-vs-pain .side.sore,.qf.qf-sore-vs-pain .side.pain{padding:64px 32px 120px}
+.qf.qf-sore-vs-pain .seam{width:84px;height:84px;font-size:30px}}
+@media (max-width:600px){.qf.qf-sore-vs-pain .side.sore,.qf.qf-sore-vs-pain .side.pain{padding:56px 20px 110px}}
+</style>
+<div class="qf qf-sore-vs-pain">
+<section class="diff">
+  <div class="wrap diff-head rv">
+    <p class="eyebrow" style="color:var(--rust)">Know the difference</p>
+    <h2 class="disp">Sore is normal.<br><span class="o">Pain is a signal.</span></h2>
+  </div>
+  <div class="split">
+    <div class="side sore">
+      <span class="ghost" aria-hidden="true">Sore</span>
+      <div class="rv">
+        <span class="tag">✓ Usually fine</span>
+        <h3>Usually normal soreness</h3>
+        <ul>
+          <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1B7D44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>Dull, achy, tight feeling in the muscles you worked</li>
+          <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1B7D44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>Shows up a day or two after training</li>
+          <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1B7D44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>Often eases once you warm up and move</li>
+          <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1B7D44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>Fades on its own within a few days</li>
+        </ul>
+      </div>
+    </div>
+    <div class="side pain">
+      <span class="ghost" aria-hidden="true">Pain</span>
+      <div class="rv d1">
+        <span class="tag">! Pay attention</span>
+        <h3>Signs to stop and get checked</h3>
+        <ul>
+          <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8530E" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 6v8M12 18h.01"/></svg></i>Sharp, stabbing, or pinpoint pain in or near a joint</li>
+          <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8530E" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 6v8M12 18h.01"/></svg></i>Swelling, numbness, tingling, or weakness</li>
+          <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8530E" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 6v8M12 18h.01"/></svg></i>Pain that gets worse as you keep moving</li>
+          <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8530E" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 6v8M12 18h.01"/></svg></i>Pain that lingers, returns, or wakes you up at night</li>
+        </ul>
+      </div>
+    </div>
+    <div class="seam" aria-hidden="true">VS</div>
+  </div>
+  <!-- NOTE: Foothills to review the clinical wording in this section before publishing. -->
+</section>
+</div>

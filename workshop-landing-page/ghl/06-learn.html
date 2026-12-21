@@ -1,0 +1,45 @@
+<!-- QFitU x Foothills | section: learn
+     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.
+     Needs 00-head-code.html in the page HEAD. -->
+<style>
+.qf.qf-learn .learn{background:var(--orange);padding:110px 0;margin-top:96px}
+.qf.qf-learn .learn .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.qf.qf-learn .side-head{position:sticky;top:110px}
+.qf.qf-learn .side-head h2{font-size:clamp(52px,6vw,92px);margin-top:16px;color:var(--ink)}
+.qf.qf-learn .side-head h2 .w{color:#fff}
+.qf.qf-learn .side-head p.sub{margin-top:22px;font-size:18px;font-weight:500;line-height:1.6;max-width:380px}
+.qf.qf-learn .side-head .btn{margin-top:28px;background:var(--ink);color:var(--cream)}
+.qf.qf-learn .side-head .btn:hover{background:#000;color:#fff}
+.qf.qf-learn .rows{border-top:2px solid var(--ink)}
+.qf.qf-learn .lrow{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;padding:28px 24px 28px 0;border-bottom:2px solid var(--ink);transition:background .25s ease,color .25s ease,padding .25s ease}
+.qf.qf-learn .lrow .n{font-family:var(--disp);font-size:76px;line-height:.9;color:transparent;-webkit-text-stroke:2px var(--ink);transition:color .25s}
+.qf.qf-learn .lrow h3{font-size:22px;font-weight:700;line-height:1.25}
+.qf.qf-learn .lrow p{margin-top:6px;font-size:15px;line-height:1.6;color:rgba(28,28,30,.78)}
+.qf.qf-learn .lrow:hover,.qf.qf-learn .lrow.hl{background:var(--ink);color:var(--cream);padding-left:24px;border-radius:18px}
+.qf.qf-learn .lrow:hover .n,.qf.qf-learn .lrow.hl .n{color:var(--orange);-webkit-text-stroke-color:var(--orange)}
+.qf.qf-learn .lrow:hover p,.qf.qf-learn .lrow.hl p{color:var(--soft)}
+@media (max-width:1024px){.qf.qf-learn .learn .wrap{grid-template-columns:1fr;gap:40px}
+.qf.qf-learn .side-head{position:static}}
+@media (max-width:600px){.qf.qf-learn .learn{padding:80px 0}
+.qf.qf-learn .lrow{grid-template-columns:72px 1fr;gap:16px}
+.qf.qf-learn .lrow .n{font-size:52px}}
+</style>
+<div class="qf qf-learn">
+<section id="learn" class="learn">
+  <div class="wrap">
+    <div class="side-head rv">
+      <p class="eyebrow">What you'll learn</p>
+      <h2 class="disp">Train smarter, <span class="w">not scared.</span></h2>
+      <p class="sub">A practical session. Real answers you can use in your next workout.</p>
+      <a href="#register" class="btn">Reserve My Seat <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <div class="rows">
+      <div class="lrow rv"><span class="n">01</span><div><h3>Normal post-workout soreness</h3><p>What's happening in your muscles and why it's part of getting stronger.</p></div></div>
+      <div class="lrow rv"><span class="n">02</span><div><h3>Warning signs something isn't right</h3><p>The red flags that mean it's time to pause, not push.</p></div></div>
+      <div class="lrow rv"><span class="n">03</span><div><h3>When pain needs a professional</h3><p>When to book an evaluation, and what a physical therapist looks for.</p></div></div>
+      <div class="lrow rv"><span class="n">04</span><div><h3>Modify instead of quitting</h3><p>How to adjust load, range, and movement so you keep training safely.</p></div></div>
+      <div class="lrow hl rv"><span class="n">05</span><div><h3>Returning after an injury</h3><p>A step-by-step path from rehab back to confident, consistent training.</p></div></div>
+    </div>
+  </div>
+</section>
+</div>

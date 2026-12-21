@@ -1,0 +1,65 @@
+<!-- QFitU x Foothills | section: agenda
+     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.
+     Needs 00-head-code.html in the page HEAD. -->
+<style>
+.qf.qf-agenda .agenda{padding:0 0 120px}
+.qf.qf-agenda .agenda .wrap{display:grid;grid-template-columns:1.3fr .9fr;gap:28px;align-items:start}
+.qf.qf-agenda .ag{background:#fff;border:1.5px solid var(--line);border-radius:32px;padding:48px}
+.qf.qf-agenda .ag-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px}
+.qf.qf-agenda .ag-head h2{font-size:clamp(46px,5vw,68px)}
+.qf.qf-agenda .ag-head span{font-size:14px;font-weight:600;color:var(--muted)}
+.qf.qf-agenda .tl{margin-top:36px;position:relative}
+.qf.qf-agenda .tl::before{content:"";position:absolute;left:131px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.qf.qf-agenda .ti{display:grid;grid-template-columns:110px 1fr;gap:42px;padding:16px 0;position:relative;align-items:center}
+.qf.qf-agenda .ti::before{content:"";position:absolute;left:125px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#fff;border:3px solid var(--orange)}
+.qf.qf-agenda .t{font-family:var(--disp);font-size:30px;line-height:1;text-align:right}
+.qf.qf-agenda .t small{font-size:14px;color:var(--muted);margin-left:3px}
+.qf.qf-agenda .what{font-size:17px;font-weight:500;line-height:1.45}
+.qf.qf-agenda .who{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.qf.qf-agenda .who.f{background:#E1F3E8;color:var(--green)}
+.qf.qf-agenda .who.q{background:var(--peach);color:var(--rust)}
+.qf.qf-agenda .who.b{background:var(--sand);color:var(--ink)}
+.qf.qf-agenda .foryou{background:var(--orange);border-radius:32px;padding:48px;position:sticky;top:100px}
+.qf.qf-agenda .foryou h2{font-size:clamp(40px,4vw,56px);color:var(--ink)}
+.qf.qf-agenda .checks{margin-top:28px;display:flex;flex-direction:column;gap:12px}
+.qf.qf-agenda .checks li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.9);border-radius:16px;padding:16px 18px;font-size:16px;font-weight:500;line-height:1.5;transition:transform .2s ease}
+.qf.qf-agenda .checks li:hover{transform:translateX(6px)}
+.qf.qf-agenda .checks li i{flex:none;width:26px;height:26px;border-radius:8px;background:var(--ink);display:flex;align-items:center;justify-content:center;margin-top:1px}
+.qf.qf-agenda .foryou .btn{margin-top:24px;width:100%;background:var(--ink);color:var(--cream)}
+.qf.qf-agenda .foryou .btn:hover{background:#000;color:#fff}
+@media (max-width:1024px){.qf.qf-agenda .agenda .wrap{grid-template-columns:1fr}
+.qf.qf-agenda .foryou{position:static}}
+@media (max-width:600px){.qf.qf-agenda .agenda{padding-bottom:80px}
+.qf.qf-agenda .ag,.qf.qf-agenda .foryou{padding:32px 22px}
+.qf.qf-agenda .tl::before{left:85px}
+.qf.qf-agenda .ti{grid-template-columns:70px 1fr;gap:34px}
+.qf.qf-agenda .ti::before{left:79px}
+.qf.qf-agenda .t{font-size:22px}
+.qf.qf-agenda .foryou .btn{font-size:15px;padding:0 16px;gap:8px}}
+</style>
+<div class="qf qf-agenda">
+<section id="agenda" class="agenda">
+  <div class="wrap">
+    <div class="ag rv">
+      <div class="ag-head"><h2 class="disp">Agenda</h2><span>75 minutes · Sat, Jan 16</span></div>
+      <div class="tl">
+        <div class="ti"><span class="t">9:00<small>AM</small></span><div class="what">Welcome + what pain really is</div></div>
+        <div class="ti"><span class="t">9:10<small>AM</small></span><div class="what">Soreness vs. warning signs<br><span class="who f">Dani · Foothills</span></div></div>
+        <div class="ti"><span class="t">9:30<small>AM</small></span><div class="what">Modify, don't quit + returning to training<br><span class="who q">Coach Mimi · QFitU</span></div></div>
+        <div class="ti"><span class="t">9:50<small>AM</small></span><div class="what">Live Q&amp;A<br><span class="who b">Both hosts</span></div></div>
+        <div class="ti"><span class="t">10:00<small>AM</small></span><div class="what">Optional TPI + balance screens</div></div>
+      </div>
+    </div>
+    <div class="foryou rv d1">
+      <h2 class="disp">This is for you if…</h2>
+      <ul class="checks">
+        <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8530E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>You're 40+ and want to stay active for decades</li>
+        <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8530E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>A nagging ache keeps you second-guessing workouts</li>
+        <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8530E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>You're finishing PT and not sure what comes next</li>
+        <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8530E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>You golf, hike, or play and want to stay in the game</li>
+      </ul>
+      <a href="#register" class="btn">That's me — save my seat <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+</div>

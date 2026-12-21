@@ -1,0 +1,18 @@
+<!-- QFitU x Foothills | section: marquee
+     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.
+     Needs 00-head-code.html in the page HEAD. -->
+<style>
+.qf.qf-marquee .marquee{background:var(--orange);color:var(--ink);overflow:hidden;padding:18px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.qf.qf-marquee .track{display:flex;width:max-content;animation:qfmarq 32s linear infinite}
+.qf.qf-marquee .track span{font-family:var(--disp);font-size:34px;line-height:1.1;text-transform:uppercase;white-space:nowrap;padding:0 28px;display:inline-flex;align-items:center;gap:56px}
+.qf.qf-marquee .track span::after{content:"✳";font-size:24px}
+@keyframes qfmarq{to{transform:translateX(-50%)}}
+</style>
+<div class="qf qf-marquee">
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Push through?</span><span>Or stop?</span><span>Get it checked</span><span>Modify, don't quit</span><span>Stronger together</span>
+    <span>Push through?</span><span>Or stop?</span><span>Get it checked</span><span>Modify, don't quit</span><span>Stronger together</span>
+  </div>
+</div>
+</div>

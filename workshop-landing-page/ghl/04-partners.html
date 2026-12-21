@@ -1,0 +1,41 @@
+<!-- QFitU x Foothills | section: partners
+     GHL: add a full-width section (no padding) > Custom JS/HTML element > paste this.
+     Needs 00-head-code.html in the page HEAD. -->
+<style>
+.qf.qf-partners .partner{padding:96px 0}
+.qf.qf-partners .partner .wrap{display:grid;grid-template-columns:auto 1fr;gap:72px;align-items:center}
+.qf.qf-partners .logos{display:flex;align-items:center;position:relative}
+.qf.qf-partners .logo{width:200px;height:200px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px -18px rgba(28,28,30,.35)}
+.qf.qf-partners .logo.f{background:#000}
+.qf.qf-partners .logo.f img{width:100%;height:100%;object-fit:contain;padding:8px}
+.qf.qf-partners .logo.q{background:#fff;margin-left:-26px;border:1.5px solid var(--line);padding:30px}
+.qf.qf-partners .logo.q img{width:100%;height:auto;object-fit:contain}
+.qf.qf-partners .plus{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:30px;z-index:2;border:4px solid var(--cream)}
+.qf.qf-partners .partner h2{font-size:clamp(44px,5vw,68px)}
+.qf.qf-partners .partner .lead{margin-top:18px;font-size:17px;line-height:1.7;color:var(--muted);max-width:620px}
+.qf.qf-partners .roles{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.qf.qf-partners .roles span{font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff}
+.qf.qf-partners .roles b{font-weight:700}
+.qf.qf-partners .roles .rf b{color:var(--green)}
+.qf.qf-partners .roles .rq b{color:var(--rust)}
+@media (max-width:1024px){.qf.qf-partners .partner .wrap{grid-template-columns:1fr;gap:40px}}
+@media (max-width:600px){.qf.qf-partners .logo{width:150px;height:150px}
+.qf.qf-partners .logo.q{padding:22px;margin-left:-14px}}
+</style>
+<div class="qf qf-partners">
+<section class="partner">
+  <div class="wrap">
+    <div class="logos rv">
+      <div class="logo f"><img src="IMAGE_URL_FOOTHILLS_LOGO" alt="Foothills Sports Medicine Physical Therapy logo" width="600" height="600" loading="lazy"></div>
+      <span class="plus" aria-hidden="true">+</span>
+      <div class="logo q"><img src="IMAGE_URL_QFITU_LOGO" alt="Quinntessential Fitness logo" width="800" height="469" loading="lazy"></div>
+    </div>
+    <div class="rv d1">
+      <p class="eyebrow" style="color:var(--rust)">Stronger together</p>
+      <h2 class="disp" style="margin-top:14px">Two teams. <span class="o">One goal.</span></h2>
+      <p class="lead">Foothills Sports Medicine Physical Therapy and Quinntessential Fitness teamed up to serve our patients and clients better. Foothills brings the clinical expertise to tell you what's going on. QFitU brings the coaching to help you train intelligently once you know.</p>
+      <div class="roles"><span class="rf"><b>Foothills</b> · what's going on</span><span class="rq"><b>QFitU</b> · how to train once you know</span></div>
+    </div>
+  </div>
+</section>
+</div>

@@ -1,0 +1,16 @@
+.foot{background:var(--orange);color:var(--ink);padding:56px 0 36px;overflow:hidden}
+.mark{font-family:var(--disp);font-size:clamp(48px,11vw,160px);line-height:.9;letter-spacing:-1px;white-space:nowrap}
+.mark .x{font-family:var(--body);font-weight:300;color:var(--cream)}
+.frow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;margin-top:32px;padding-top:24px;border-top:2px solid var(--ink);font-size:14px;font-weight:600}
+.disclaimer{margin-top:18px;font-size:13px;line-height:1.6;max-width:720px}
+---HTML---
+<footer class="foot">
+  <div class="wrap">
+    <div class="mark" aria-hidden="true">QFitU <span class="x">×</span> Foothills</div>
+    <div class="frow">
+      <span>Quinntessential Fitness × Foothills Sports Medicine Physical Therapy</span>
+      <span>QFitU · (602) 492-1452 · Foothills · [PHONE]</span>
+    </div>
+    <p class="disclaimer">This workshop is educational and isn't a substitute for an individual medical evaluation. If you have severe or worsening pain, see a healthcare provider.</p>
+  </div>
+</footer>

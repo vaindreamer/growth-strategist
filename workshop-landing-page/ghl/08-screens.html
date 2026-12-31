@@ -65,7 +65,7 @@ html{overflow-x:clip}
       <div class="tests">
         <div class="test">
           <div class="ico"><svg width="120" height="80" viewBox="0 0 120 80" fill="none" aria-hidden="true"><path d="M18 66 C 30 10, 90 10, 102 66" stroke="#E8530E" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/><circle cx="102" cy="66" r="5" fill="#FAF7F2"/><path d="M60 70 L60 30" stroke="#3CCB73" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="24" r="6" stroke="#3CCB73" stroke-width="3"/></svg></div>
-          <div><h3>TPI Movement Screen</h3><p>Golf-specific mobility and stability check.</p></div>
+          <div><h3>Movement Screen</h3><p>A quick check of your mobility and stability.</p></div>
         </div>
         <div class="test">
           <div class="ico"><svg width="120" height="80" viewBox="0 0 120 80" fill="none" aria-hidden="true"><path d="M10 62 H110" stroke="#3A3A3D" stroke-width="3" stroke-linecap="round"/><path d="M60 62 L60 34 M60 34 L44 46 M60 34 L76 46 M60 44 L52 62" stroke="#3CCB73" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="24" r="6" stroke="#3CCB73" stroke-width="3"/><path d="M20 46 q6 -8 12 0 t12 0" stroke="#E8530E" stroke-width="3" stroke-linecap="round"/><path d="M76 46 q6 -8 12 0 t12 0" stroke="#E8530E" stroke-width="3" stroke-linecap="round"/></svg></div>
@@ -83,7 +83,14 @@ html{overflow-x:clip}
   var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
     es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
   },{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
+  function bleed(){
+    var cw=d.clientWidth,els=document.querySelectorAll('.qf');
+    for(var i=0;i<els.length;i++){var el=els[i],s=el.style;
+      s.left='0';s.right='auto';s.marginLeft='0';s.marginRight='0';s.width=cw+'px';s.maxWidth=cw+'px';
+      var x=el.getBoundingClientRect().left;if(Math.abs(x)>.5){s.marginLeft=(-x)+'px';}}
+  }
   function scan(){
+    bleed();
     if(io){d.classList.add('qf-js');}
     var els=document.querySelectorAll('.qf .rv:not([data-qfo])');
     for(var i=0;i<els.length;i++){els[i].setAttribute('data-qfo','');if(io){io.observe(els[i]);}else{els[i].classList.add('in');}}
@@ -97,6 +104,7 @@ html{overflow-x:clip}
   scan();
   if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',scan);}
   window.addEventListener('load',scan);
+  window.addEventListener('resize',bleed);
   setTimeout(function(){var els=document.querySelectorAll('.qf .rv:not(.in)');for(var i=0;i<els.length;i++){if(els[i].getBoundingClientRect().top<window.innerHeight){els[i].classList.add('in');}}},2500);
 })();
 </script>

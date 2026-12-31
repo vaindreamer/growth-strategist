@@ -1,4 +1,4 @@
-.learn{background:var(--qf-orange);padding:110px 0;margin-top:96px}
+.learn{background:var(--qf-orange);padding:110px 0}
 .learn .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
 .side-head{position:sticky;top:110px}
 .side-head h2{font-size:clamp(52px,6vw,92px);margin-top:16px;color:var(--qf-ink)}
